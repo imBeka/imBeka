@@ -1,22 +1,23 @@
-# Hi, I'm Bekzod
+<div align="center">
 
-Backend engineer in Tashkent. I build systems where orders and payments must not get lost: POS and payment integrations, idempotent APIs, queues and reconciliation.
+# Bekzod Yuldashev
 
-**Main stack:** TypeScript · Node.js · NestJS · PostgreSQL · Redis · Docker
-**Also:** Python · React
+Software engineer from Tashkent<br>
+Backend, web, mobile and bots
 
-## What I work on
+<a href="https://www.linkedin.com/in/bek-yuldashev/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn"></a>
 
-**Restaurant ordering (TableTap).** Backend for guest self-ordering from tablets, connected to the restaurant's point-of-sale system. Private code.
-- Reliable order delivery with an outbox, retries and status checks
-- A core that doesn't depend on any one POS, with the module boundaries checked in CI
-- One contract test suite that runs against every POS adapter
+### Tech
 
-**[EasyClub](https://apps.apple.com/uz/app/easyclub-meetups-events/id6757850291).** Meetups and events app: NestJS backend, web, admin panel and mobile app. Private code.
-- Bookings, tournaments, Glicko-2 ratings, realtime chat and localized push notifications
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cnestjs%2Cpostgres%2Credis%2Cdocker%2Creact%2Cpython&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,postgres,redis,docker,react,python&theme=light" alt="TypeScript, Node.js, NestJS, PostgreSQL, Redis, Docker, React, Python">
+</picture>
 
-**[Auto-SFX](https://github.com/imBeka/SFX).** A Telegram bot that detects events in a video and adds matching sound effects. Python, FFmpeg, Redis. In progress.
+</div>
 
-## Contact
+### Projects
 
-[LinkedIn](https://www.linkedin.com/in/bek-yuldashev/)
+- **[EasyClub](https://apps.apple.com/uz/app/easyclub-meetups-events/id6757850291)**: meetups and events app for iOS
+- **[Auto-SFX](https://github.com/imBeka/SFX)**: Telegram bot that adds sound effects to videos
+- **[FYP-Loyalty](https://github.com/imBeka/FYP-Loyalty)**: loyalty system for coffee shops, my final-year project
